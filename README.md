@@ -78,9 +78,9 @@ Here are some ideas to get you started:
 * **2026 HACKSIUM BUSAN** — Finalist *(Team 일단 조니워커블루를 마셔봐)*
 * **2026 KISIA 정보보호 경진대회** — 9th Place *(Team Whois)*
 * **HITCON CTF 2026** — 4th Place *(Team Korea Hacking Club Alliance)*
-* **2026 AI Cyber Defense Contest** — Finalist *(Team 0x616a6f75)*
 * **KDFS Challenge 2026** — 장려상 *(Team Whois_DF)*
 * **2026년 TS 보안 허점을 찾아라!** — 장려상 *(Team 간장게장)*
+* **2026 AI Cyber Defense Contest** — 특별상 *(Team 0x616a6f75)*
 
 ---
 
