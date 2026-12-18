@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 ---
 
 ## Contact
-> [Email](mailto:2045minkyu12389@gmail.com) · [GitHub](https://github.com/0o3q) · [X (Twitter)](https://x.com/mmmingw) · [LinkedIn](https://www.linkedin.com/in/%EB%AF%BC%EA%B7%9C-%EA%B9%80-62a8a1357)
+> [Email](mailto:2045minkyu12389@gmail.com) · [GitHub](https://github.com/0o3q) · [X (Twitter)](https://x.com/mmmingw) · [LinkedIn](https://www.linkedin.com/in/mkkim2045)
 
 ---
 
@@ -32,10 +32,10 @@ Here are some ideas to get you started:
 
 ## Experience
 
-* **Contents Research Intern Enki WhiteHat** *(Jul 2025 - Dec 2025)*
-  * Jeopardy, Scenario, and Livefire CTF challenge & training content development
 * **Republic of Korea Air Force** *(Apr 2023 - Jan 2025)*
   * CERT
+* **Contents Research Intern Enki WhiteHat** *(Jul 2025 - Dec 2025)*
+  * Jeopardy, Scenario, and Livefire CTF challenge & training content development
 
 ---
 
@@ -87,12 +87,12 @@ Here are some ideas to get you started:
 ## Vulnerability Disclosures
 
 ### CVE
-* **2024**
-  * `CVE-2024-27965`
-* **2023**
-  * `CVE-2023-27429` · `CVE-2023-30746` · `CVE-2023-32236`
 * **2022**
   * `CVE-2022-46843` · `CVE-2022-46858` · `CVE-2022-46864` · `CVE-2022-47140` · `CVE-2022-47145` · `CVE-2022-47158` · `CVE-2022-47173` · `CVE-2022-47435` · `CVE-2022-47436` · `CVE-2022-47437` · `CVE-2022-47441` · `CVE-2022-47445` · `CVE-2022-47449` · `CVE-2022-47589`
+* **2023**
+  * `CVE-2023-27429` · `CVE-2023-30746` · `CVE-2023-32236`
+* **2024**
+  * `CVE-2024-27965`
 
 ### KVE
 * **2023**
